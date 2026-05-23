@@ -1,0 +1,10 @@
+Main.class
+model\MissionOutcome.class
+model\Sorcerer.class
+gui\MissionAnalyzerGUI.class
+parser\JsonMissionParser.class
+model\Technique.class
+parser\XmlMissionParser.class
+parser\MissionParser.class
+model\Mission.class
+parser\TxtMissionParser.class
